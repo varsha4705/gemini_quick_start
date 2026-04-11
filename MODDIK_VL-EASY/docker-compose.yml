@@ -1,0 +1,31 @@
+# Moddik VFEP — Development Docker Compose
+#
+# Only the toolchain container runs in Docker.
+# Backend + Frontend run locally (npm run dev).
+#
+# Usage:
+#   docker compose up -d toolchain
+#   cd backend && npm run dev
+#   cd frontend && npm run dev
+
+services:
+  redis:
+    image: redis:alpine
+    container_name: moddik-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+
+  toolchain:
+    container_name: moddik-toolchain
+    build:
+      context: ./backend/docker
+      dockerfile: Dockerfile.toolchain
+    volumes:
+      - toolchain-work:/work
+    # Stays alive for `docker exec` usage by the backend
+
+volumes:
+  toolchain-work:
+  redis-data:

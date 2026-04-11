@@ -2,8 +2,10 @@ from google import genai
 from google.genai import types
 from  dotenv import load_dotenv
 import os
+import time
+import requests
 load_dotenv()
-
+time.sleep(30)
 client = genai.Client(api_key=os.getenv("GEMINI_APIKEY"))
 
 # This is a manual, two turn multimodal function calling workflow:

@@ -1,0 +1,340 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1904pt" height="690pt" viewBox="0.00 0.00 1904.00 690.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 686.08)">
+<title>ModdikProductArchitecture</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-686.08 1900,-686.08 1900,4 -4,4"/>
+<g id="clust1" class="cluster">
+<title>cluster_users</title>
+<path fill="#f9fafb" stroke="#9ca3af" stroke-dasharray="5,2" d="M280,-565.4C280,-565.4 772,-565.4 772,-565.4 778,-565.4 784,-571.4 784,-577.4 784,-577.4 784,-662.08 784,-662.08 784,-668.08 778,-674.08 772,-674.08 772,-674.08 280,-674.08 280,-674.08 274,-674.08 268,-668.08 268,-662.08 268,-662.08 268,-577.4 268,-577.4 268,-571.4 274,-565.4 280,-565.4"/>
+<text xml:space="preserve" text-anchor="middle" x="526" y="-657.48" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00" fill="#4b5563">Target Users</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_edge</title>
+<path fill="#ffffff" stroke="#9ca3af" stroke-dasharray="5,2" d="M459,-431.6C459,-431.6 873,-431.6 873,-431.6 879,-431.6 885,-437.6 885,-443.6 885,-443.6 885,-508.4 885,-508.4 885,-514.4 879,-520.4 873,-520.4 873,-520.4 459,-520.4 459,-520.4 453,-520.4 447,-514.4 447,-508.4 447,-508.4 447,-443.6 447,-443.6 447,-437.6 453,-431.6 459,-431.6"/>
+<text xml:space="preserve" text-anchor="middle" x="666" y="-503.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Edge &amp; Delivery Network</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_clients</title>
+<path fill="#f1f5f9" stroke="#cbd5e1" d="M20,-297.8C20,-297.8 671,-297.8 671,-297.8 677,-297.8 683,-303.8 683,-309.8 683,-309.8 683,-374.6 683,-374.6 683,-380.6 677,-386.6 671,-386.6 671,-386.6 20,-386.6 20,-386.6 14,-386.6 8,-380.6 8,-374.6 8,-374.6 8,-309.8 8,-309.8 8,-303.8 14,-297.8 20,-297.8"/>
+<text xml:space="preserve" text-anchor="middle" x="345.5" y="-370" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Moddik Client Portals</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_services</title>
+<path fill="#f8fafc" stroke="#cbd5e1" d="M730,-297.8C730,-297.8 1876,-297.8 1876,-297.8 1882,-297.8 1888,-303.8 1888,-309.8 1888,-309.8 1888,-374.6 1888,-374.6 1888,-380.6 1882,-386.6 1876,-386.6 1876,-386.6 730,-386.6 730,-386.6 724,-386.6 718,-380.6 718,-374.6 718,-374.6 718,-309.8 718,-309.8 718,-303.8 724,-297.8 730,-297.8"/>
+<text xml:space="preserve" text-anchor="middle" x="1303" y="-370" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Core Platform Services (Microservices Layer)</text>
+</g>
+<g id="clust5" class="cluster">
+<title>cluster_execution</title>
+<path fill="#fef2f2" stroke="#cbd5e1" d="M517,-8C517,-8 897,-8 897,-8 903,-8 909,-14 909,-20 909,-20 909,-219.8 909,-219.8 909,-225.8 903,-231.8 897,-231.8 897,-231.8 517,-231.8 517,-231.8 511,-231.8 505,-225.8 505,-219.8 505,-219.8 505,-20 505,-20 505,-14 511,-8 517,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="707" y="-215.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Scalable Hardware Execution Environment</text>
+</g>
+<g id="clust6" class="cluster">
+<title>cluster_data</title>
+<path fill="#f0fdf4" stroke="#cbd5e1" d="M1027,-134C1027,-134 1381,-134 1381,-134 1387,-134 1393,-140 1393,-146 1393,-146 1393,-228.8 1393,-228.8 1393,-234.8 1387,-240.8 1381,-240.8 1381,-240.8 1027,-240.8 1027,-240.8 1021,-240.8 1015,-234.8 1015,-228.8 1015,-228.8 1015,-146 1015,-146 1015,-140 1021,-134 1027,-134"/>
+<text xml:space="preserve" text-anchor="middle" x="1204" y="-224.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Data &amp; Persistence Layer</text>
+</g>
+<g id="clust7" class="cluster">
+<title>cluster_thirdparty</title>
+<path fill="#ffffff" stroke="#9ca3af" stroke-dasharray="5,2" d="M1510,-143C1510,-143 1838,-143 1838,-143 1844,-143 1850,-149 1850,-155 1850,-155 1850,-219.8 1850,-219.8 1850,-225.8 1844,-231.8 1838,-231.8 1838,-231.8 1510,-231.8 1510,-231.8 1504,-231.8 1498,-225.8 1498,-219.8 1498,-219.8 1498,-155 1498,-155 1498,-149 1504,-143 1510,-143"/>
+<text xml:space="preserve" text-anchor="middle" x="1674" y="-215.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">External Integrations</text>
+</g>
+<!-- Students -->
+<g id="node1" class="node">
+<title>Students</title>
+<ellipse fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.5" cx="378" cy="-607.34" rx="101.74" ry="33.94"/>
+<text xml:space="preserve" text-anchor="middle" x="378" y="-611.54" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Students &amp; Learners</text>
+<text xml:space="preserve" text-anchor="middle" x="378" y="-594.74" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(Browser / Mobile)</text>
+</g>
+<!-- CDN -->
+<g id="node3" class="node">
+<title>CDN</title>
+<path fill="#fef3c7" stroke="#fbbf24" stroke-width="1.5" d="M617.31,-487.6C617.31,-487.6 466.69,-487.6 466.69,-487.6 460.69,-487.6 454.69,-481.6 454.69,-475.6 454.69,-475.6 454.69,-451.6 454.69,-451.6 454.69,-445.6 460.69,-439.6 466.69,-439.6 466.69,-439.6 617.31,-439.6 617.31,-439.6 623.31,-439.6 629.31,-445.6 629.31,-451.6 629.31,-451.6 629.31,-475.6 629.31,-475.6 629.31,-481.6 623.31,-487.6 617.31,-487.6"/>
+<text xml:space="preserve" text-anchor="middle" x="542" y="-467.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Global CDN &amp; WAF</text>
+<text xml:space="preserve" text-anchor="middle" x="542" y="-451" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(Static Assets &amp; Security)</text>
+</g>
+<!-- Students&#45;&gt;CDN -->
+<g id="edge1" class="edge">
+<title>Students-&gt;CDN</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M467.22,-590.29C467.22,-590.29 467.22,-500.6 467.22,-500.6"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="470.72,-500.6 467.22,-490.6 463.72,-500.6 470.72,-500.6"/>
+<text xml:space="preserve" text-anchor="middle" x="499.53" y="-531.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.00"> HTTPS</text>
+</g>
+<!-- Instructors -->
+<g id="node2" class="node">
+<title>Instructors</title>
+<ellipse fill="#fae8ff" stroke="#e879f9" stroke-width="1.5" cx="653" cy="-607.34" rx="123.19" ry="33.94"/>
+<text xml:space="preserve" text-anchor="middle" x="653" y="-611.54" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Instructors &amp; Universities</text>
+<text xml:space="preserve" text-anchor="middle" x="653" y="-594.74" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(Institution Dashboard)</text>
+</g>
+<!-- Instructors&#45;&gt;CDN -->
+<g id="edge2" class="edge">
+<title>Instructors-&gt;CDN</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M579.56,-579.63C579.56,-579.63 579.56,-500.15 579.56,-500.15"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="583.06,-500.15 579.56,-490.15 576.06,-500.15 583.06,-500.15"/>
+</g>
+<!-- LearningApp -->
+<g id="node5" class="node">
+<title>LearningApp</title>
+<path fill="#cffafe" stroke="#22d3ee" stroke-width="1.5" d="M197.63,-353.8C197.63,-353.8 28.37,-353.8 28.37,-353.8 22.37,-353.8 16.37,-347.8 16.37,-341.8 16.37,-341.8 16.37,-317.8 16.37,-317.8 16.37,-311.8 22.37,-305.8 28.37,-305.8 28.37,-305.8 197.63,-305.8 197.63,-305.8 203.63,-305.8 209.63,-311.8 209.63,-317.8 209.63,-317.8 209.63,-341.8 209.63,-341.8 209.63,-347.8 203.63,-353.8 197.63,-353.8"/>
+<text xml:space="preserve" text-anchor="middle" x="113" y="-334" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Interactive Learning App</text>
+<text xml:space="preserve" text-anchor="middle" x="113" y="-317.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(Course Modules &amp; Quizzes)</text>
+</g>
+<!-- CDN&#45;&gt;LearningApp -->
+<g id="edge3" class="edge">
+<title>CDN-&gt;LearningApp</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M454.43,-464C337.58,-464 145.21,-464 145.21,-464 145.21,-464 145.21,-366.68 145.21,-366.68"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="148.71,-366.68 145.21,-356.68 141.71,-366.68 148.71,-366.68"/>
+</g>
+<!-- VirtualIDE -->
+<g id="node6" class="node">
+<title>VirtualIDE</title>
+<path fill="#cffafe" stroke="#22d3ee" stroke-width="1.5" d="M663.3,-353.8C663.3,-353.8 500.7,-353.8 500.7,-353.8 494.7,-353.8 488.7,-347.8 488.7,-341.8 488.7,-341.8 488.7,-317.8 488.7,-317.8 488.7,-311.8 494.7,-305.8 500.7,-305.8 500.7,-305.8 663.3,-305.8 663.3,-305.8 669.3,-305.8 675.3,-311.8 675.3,-317.8 675.3,-317.8 675.3,-341.8 675.3,-341.8 675.3,-347.8 669.3,-353.8 663.3,-353.8"/>
+<text xml:space="preserve" text-anchor="middle" x="582" y="-334" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Virtual FPGA Studio</text>
+<text xml:space="preserve" text-anchor="middle" x="582" y="-317.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(Web-based Hardware IDE)</text>
+</g>
+<!-- CDN&#45;&gt;VirtualIDE -->
+<g id="edge4" class="edge">
+<title>CDN-&gt;VirtualIDE</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M559,-439.06C559,-439.06 559,-366.46 559,-366.46"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="562.5,-366.46 559,-356.46 555.5,-366.46 562.5,-366.46"/>
+</g>
+<!-- AdminDash -->
+<g id="node7" class="node">
+<title>AdminDash</title>
+<path fill="#cffafe" stroke="#22d3ee" stroke-width="1.5" d="M426.63,-353.8C426.63,-353.8 271.37,-353.8 271.37,-353.8 265.37,-353.8 259.37,-347.8 259.37,-341.8 259.37,-341.8 259.37,-317.8 259.37,-317.8 259.37,-311.8 265.37,-305.8 271.37,-305.8 271.37,-305.8 426.63,-305.8 426.63,-305.8 432.63,-305.8 438.63,-311.8 438.63,-317.8 438.63,-317.8 438.63,-341.8 438.63,-341.8 438.63,-347.8 432.63,-353.8 426.63,-353.8"/>
+<text xml:space="preserve" text-anchor="middle" x="349" y="-334" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Admin Analytics Portal</text>
+<text xml:space="preserve" text-anchor="middle" x="349" y="-317.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(Curriculum Management)</text>
+</g>
+<!-- CDN&#45;&gt;AdminDash -->
+<g id="edge5" class="edge">
+<title>CDN-&gt;AdminDash</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M471.7,-439.1C471.7,-400.53 471.7,-330 471.7,-330 471.7,-330 451.41,-330 451.41,-330"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="451.41,-326.5 441.41,-330 451.41,-333.5 451.41,-326.5"/>
+</g>
+<!-- LoadBalancer -->
+<g id="node4" class="node">
+<title>LoadBalancer</title>
+<path fill="#fef3c7" stroke="#fbbf24" stroke-width="1.5" d="M864.76,-487.6C864.76,-487.6 691.24,-487.6 691.24,-487.6 685.24,-487.6 679.24,-481.6 679.24,-475.6 679.24,-475.6 679.24,-451.6 679.24,-451.6 679.24,-445.6 685.24,-439.6 691.24,-439.6 691.24,-439.6 864.76,-439.6 864.76,-439.6 870.76,-439.6 876.76,-445.6 876.76,-451.6 876.76,-451.6 876.76,-475.6 876.76,-475.6 876.76,-481.6 870.76,-487.6 864.76,-487.6"/>
+<text xml:space="preserve" text-anchor="middle" x="778" y="-467.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">API Gateway / Load Balancer</text>
+<text xml:space="preserve" text-anchor="middle" x="778" y="-451" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(Traffic Routing &amp; TLS)</text>
+</g>
+<!-- AuthService -->
+<g id="node8" class="node">
+<title>AuthService</title>
+<path fill="#e0e7ff" stroke="#818cf8" stroke-width="1.5" d="M1625.67,-353.8C1625.67,-353.8 1472.33,-353.8 1472.33,-353.8 1466.33,-353.8 1460.33,-347.8 1460.33,-341.8 1460.33,-341.8 1460.33,-317.8 1460.33,-317.8 1460.33,-311.8 1466.33,-305.8 1472.33,-305.8 1472.33,-305.8 1625.67,-305.8 1625.67,-305.8 1631.67,-305.8 1637.67,-311.8 1637.67,-317.8 1637.67,-317.8 1637.67,-341.8 1637.67,-341.8 1637.67,-347.8 1631.67,-353.8 1625.67,-353.8"/>
+<text xml:space="preserve" text-anchor="middle" x="1549" y="-334" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Identity &amp; Access Mgt.</text>
+<text xml:space="preserve" text-anchor="middle" x="1549" y="-317.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(Authentication &amp; RBAC)</text>
+</g>
+<!-- LoadBalancer&#45;&gt;AuthService -->
+<g id="edge10" class="edge">
+<title>LoadBalancer-&gt;AuthService</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M877.22,-468C1085.45,-468 1549,-468 1549,-468 1549,-468 1549,-366.78 1549,-366.78"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="1552.5,-366.78 1549,-356.78 1545.5,-366.78 1552.5,-366.78"/>
+</g>
+<!-- CourseService -->
+<g id="node9" class="node">
+<title>CourseService</title>
+<path fill="#e0e7ff" stroke="#818cf8" stroke-width="1.5" d="M1141.52,-353.8C1141.52,-353.8 964.48,-353.8 964.48,-353.8 958.48,-353.8 952.48,-347.8 952.48,-341.8 952.48,-341.8 952.48,-317.8 952.48,-317.8 952.48,-311.8 958.48,-305.8 964.48,-305.8 964.48,-305.8 1141.52,-305.8 1141.52,-305.8 1147.52,-305.8 1153.52,-311.8 1153.52,-317.8 1153.52,-317.8 1153.52,-341.8 1153.52,-341.8 1153.52,-347.8 1147.52,-353.8 1141.52,-353.8"/>
+<text xml:space="preserve" text-anchor="middle" x="1053" y="-334" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Curriculum Engine</text>
+<text xml:space="preserve" text-anchor="middle" x="1053" y="-317.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(Content &amp; Progress Delivery)</text>
+</g>
+<!-- LoadBalancer&#45;&gt;CourseService -->
+<g id="edge11" class="edge">
+<title>LoadBalancer-&gt;CourseService</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M877.28,-449C956.05,-449 1053,-449 1053,-449 1053,-449 1053,-366.77 1053,-366.77"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="1056.5,-366.77 1053,-356.77 1049.5,-366.77 1056.5,-366.77"/>
+</g>
+<!-- AI_Tutor -->
+<g id="node10" class="node">
+<title>AI_Tutor</title>
+<path fill="#e0e7ff" stroke="#818cf8" stroke-width="1.5" d="M1868.44,-353.8C1868.44,-353.8 1699.56,-353.8 1699.56,-353.8 1693.56,-353.8 1687.56,-347.8 1687.56,-341.8 1687.56,-341.8 1687.56,-317.8 1687.56,-317.8 1687.56,-311.8 1693.56,-305.8 1699.56,-305.8 1699.56,-305.8 1868.44,-305.8 1868.44,-305.8 1874.44,-305.8 1880.44,-311.8 1880.44,-317.8 1880.44,-317.8 1880.44,-341.8 1880.44,-341.8 1880.44,-347.8 1874.44,-353.8 1868.44,-353.8"/>
+<text xml:space="preserve" text-anchor="middle" x="1784" y="-334" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">AI Tutor Engine</text>
+<text xml:space="preserve" text-anchor="middle" x="1784" y="-317.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(Contextual Chat Assistance)</text>
+</g>
+<!-- LoadBalancer&#45;&gt;AI_Tutor -->
+<g id="edge12" class="edge">
+<title>LoadBalancer-&gt;AI_Tutor</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M877.21,-478C1131.01,-478 1784,-478 1784,-478 1784,-478 1784,-366.54 1784,-366.54"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="1787.5,-366.54 1784,-356.54 1780.5,-366.54 1787.5,-366.54"/>
+</g>
+<!-- CollabService -->
+<g id="node11" class="node">
+<title>CollabService</title>
+<path fill="#e0e7ff" stroke="#818cf8" stroke-width="1.5" d="M1398.83,-353.8C1398.83,-353.8 1215.17,-353.8 1215.17,-353.8 1209.17,-353.8 1203.17,-347.8 1203.17,-341.8 1203.17,-341.8 1203.17,-317.8 1203.17,-317.8 1203.17,-311.8 1209.17,-305.8 1215.17,-305.8 1215.17,-305.8 1398.83,-305.8 1398.83,-305.8 1404.83,-305.8 1410.83,-311.8 1410.83,-317.8 1410.83,-317.8 1410.83,-341.8 1410.83,-341.8 1410.83,-347.8 1404.83,-353.8 1398.83,-353.8"/>
+<text xml:space="preserve" text-anchor="middle" x="1307" y="-334" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Real-time Collaboration</text>
+<text xml:space="preserve" text-anchor="middle" x="1307" y="-317.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(Messaging &amp; Announcements)</text>
+</g>
+<!-- LoadBalancer&#45;&gt;CollabService -->
+<g id="edge13" class="edge">
+<title>LoadBalancer-&gt;CollabService</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M877.5,-459C1030.74,-459 1307,-459 1307,-459 1307,-459 1307,-366.68 1307,-366.68"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="1310.5,-366.68 1307,-356.68 1303.5,-366.68 1310.5,-366.68"/>
+</g>
+<!-- SimOrchestrator -->
+<g id="node12" class="node">
+<title>SimOrchestrator</title>
+<path fill="#e0e7ff" stroke="#818cf8" stroke-width="1.5" d="M890.47,-353.8C890.47,-353.8 737.53,-353.8 737.53,-353.8 731.53,-353.8 725.53,-347.8 725.53,-341.8 725.53,-341.8 725.53,-317.8 725.53,-317.8 725.53,-311.8 731.53,-305.8 737.53,-305.8 737.53,-305.8 890.47,-305.8 890.47,-305.8 896.47,-305.8 902.47,-311.8 902.47,-317.8 902.47,-317.8 902.47,-341.8 902.47,-341.8 902.47,-347.8 896.47,-353.8 890.47,-353.8"/>
+<text xml:space="preserve" text-anchor="middle" x="814" y="-334" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Simulation Orchestrator</text>
+<text xml:space="preserve" text-anchor="middle" x="814" y="-317.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(Job Queuing &amp; Dispatch)</text>
+</g>
+<!-- LoadBalancer&#45;&gt;SimOrchestrator -->
+<g id="edge14" class="edge">
+<title>LoadBalancer-&gt;SimOrchestrator</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M801.14,-439.06C801.14,-439.06 801.14,-366.46 801.14,-366.46"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="804.64,-366.46 801.14,-356.46 797.64,-366.46 804.64,-366.46"/>
+</g>
+<!-- LearningApp&#45;&gt;LoadBalancer -->
+<g id="edge6" class="edge">
+<title>LearningApp-&gt;LoadBalancer</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M80.79,-354.16C80.79,-378.08 80.79,-411 80.79,-411 80.79,-411 690.82,-411 690.82,-411 690.82,-411 690.82,-426.88 690.82,-426.88"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="687.32,-426.88 690.82,-436.88 694.32,-426.88 687.32,-426.88"/>
+<text xml:space="preserve" text-anchor="middle" x="645.78" y="-397.6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.00"> REST API</text>
+</g>
+<!-- VirtualIDE&#45;&gt;LoadBalancer -->
+<g id="edge7" class="edge">
+<title>VirtualIDE-&gt;LoadBalancer</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M652.3,-354.41C652.3,-393.16 652.3,-464 652.3,-464 652.3,-464 666.38,-464 666.38,-464"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="666.38,-467.5 676.38,-464 666.38,-460.5 666.38,-467.5"/>
+</g>
+<!-- WS_Server -->
+<g id="node13" class="node">
+<title>WS_Server</title>
+<path fill="#fecaca" stroke="#f87171" stroke-width="1.5" d="M664.66,-199C664.66,-199 525.34,-199 525.34,-199 519.34,-199 513.34,-193 513.34,-187 513.34,-187 513.34,-163 513.34,-163 513.34,-157 519.34,-151 525.34,-151 525.34,-151 664.66,-151 664.66,-151 670.66,-151 676.66,-157 676.66,-163 676.66,-163 676.66,-187 676.66,-187 676.66,-193 670.66,-199 664.66,-199"/>
+<text xml:space="preserve" text-anchor="middle" x="595" y="-179.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Real-time Sim Gateway</text>
+<text xml:space="preserve" text-anchor="middle" x="595" y="-162.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(WebSocket Server)</text>
+</g>
+<!-- VirtualIDE&#45;&gt;WS_Server -->
+<g id="edge9" class="edge">
+<title>VirtualIDE-&gt;WS_Server</title>
+<path fill="none" stroke="#f87171" stroke-width="1.5" d="M594.32,-293C594.32,-293 594.32,-211.94 594.32,-211.94"/>
+<polygon fill="#f87171" stroke="#f87171" stroke-width="1.5" points="590.82,-293 594.32,-303 597.82,-293 590.82,-293"/>
+<polygon fill="#f87171" stroke="#f87171" stroke-width="1.5" points="597.82,-211.94 594.32,-201.94 590.82,-211.94 597.82,-211.94"/>
+<text xml:space="preserve" text-anchor="middle" x="625.51" y="-263.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.00"> WebSocket</text>
+<text xml:space="preserve" text-anchor="middle" x="625.51" y="-251.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.00">(Low-latency I/O)</text>
+</g>
+<!-- AdminDash&#45;&gt;LoadBalancer -->
+<g id="edge8" class="edge">
+<title>AdminDash-&gt;LoadBalancer</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M357.44,-354.37C357.44,-367.91 357.44,-382 357.44,-382 357.44,-382 702.39,-382 702.39,-382 702.39,-382 702.39,-426.85 702.39,-426.85"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="698.89,-426.85 702.39,-436.85 705.89,-426.85 698.89,-426.85"/>
+</g>
+<!-- PrimaryDB -->
+<g id="node16" class="node">
+<title>PrimaryDB</title>
+<path fill="#bbf7d0" stroke="#4ade80" stroke-width="1.5" d="M1384.78,-202C1384.78,-205.31 1349.92,-208 1307,-208 1264.08,-208 1229.22,-205.31 1229.22,-202 1229.22,-202 1229.22,-148 1229.22,-148 1229.22,-144.69 1264.08,-142 1307,-142 1349.92,-142 1384.78,-144.69 1384.78,-148 1384.78,-148 1384.78,-202 1384.78,-202"/>
+<path fill="none" stroke="#4ade80" stroke-width="1.5" d="M1384.78,-202C1384.78,-198.69 1349.92,-196 1307,-196 1264.08,-196 1229.22,-198.69 1229.22,-202"/>
+<text xml:space="preserve" text-anchor="middle" x="1307" y="-179.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Primary Datastore</text>
+<text xml:space="preserve" text-anchor="middle" x="1307" y="-162.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(Users, Courses, Chat)</text>
+</g>
+<!-- AuthService&#45;&gt;PrimaryDB -->
+<g id="edge15" class="edge">
+<title>AuthService-&gt;PrimaryDB</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M1483.38,-305.14C1483.38,-268.77 1483.38,-205 1483.38,-205 1483.38,-205 1397.66,-205 1397.66,-205"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="1397.66,-201.5 1387.66,-205 1397.66,-208.5 1397.66,-201.5"/>
+</g>
+<!-- Firebase -->
+<g id="node19" class="node">
+<title>Firebase</title>
+<path fill="#fef08a" stroke="#eab308" stroke-width="1.5" d="M1621.58,-199C1621.58,-199 1518.42,-199 1518.42,-199 1512.42,-199 1506.42,-193 1506.42,-187 1506.42,-187 1506.42,-163 1506.42,-163 1506.42,-157 1512.42,-151 1518.42,-151 1518.42,-151 1621.58,-151 1621.58,-151 1627.58,-151 1633.58,-157 1633.58,-163 1633.58,-163 1633.58,-187 1633.58,-187 1633.58,-193 1627.58,-199 1621.58,-199"/>
+<text xml:space="preserve" text-anchor="middle" x="1570" y="-179.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Firebase Services</text>
+<text xml:space="preserve" text-anchor="middle" x="1570" y="-162.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(Auth Provider)</text>
+</g>
+<!-- AuthService&#45;&gt;Firebase -->
+<g id="edge19" class="edge">
+<title>AuthService-&gt;Firebase</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M1570,-305.27C1570,-305.27 1570,-211.94 1570,-211.94"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="1573.5,-211.94 1570,-201.94 1566.5,-211.94 1573.5,-211.94"/>
+<text xml:space="preserve" text-anchor="middle" x="1571.27" y="-257.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.00"> Delegate Auth</text>
+</g>
+<!-- CourseService&#45;&gt;PrimaryDB -->
+<g id="edge16" class="edge">
+<title>CourseService-&gt;PrimaryDB</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M1109.9,-305.25C1109.9,-268.64 1109.9,-204 1109.9,-204 1109.9,-204 1216.26,-204 1216.26,-204"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="1216.26,-207.5 1226.26,-204 1216.26,-200.5 1216.26,-207.5"/>
+</g>
+<!-- BlobStore -->
+<g id="node17" class="node">
+<title>BlobStore</title>
+<polygon fill="#bbf7d0" stroke="#4ade80" stroke-width="1.5" points="1179.36,-199 1176.36,-203 1155.36,-203 1152.36,-199 1022.64,-199 1022.64,-151 1179.36,-151 1179.36,-199"/>
+<text xml:space="preserve" text-anchor="middle" x="1101" y="-179.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Object Storage</text>
+<text xml:space="preserve" text-anchor="middle" x="1101" y="-162.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(User Codes &amp; Media)</text>
+</g>
+<!-- CourseService&#45;&gt;BlobStore -->
+<g id="edge18" class="edge">
+<title>CourseService-&gt;BlobStore</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M1066.27,-305.27C1066.27,-305.27 1066.27,-211.94 1066.27,-211.94"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="1069.77,-211.94 1066.27,-201.94 1062.77,-211.94 1069.77,-211.94"/>
+</g>
+<!-- AI_Tutor&#45;&gt;PrimaryDB -->
+<g id="edge25" class="edge">
+<title>AI_Tutor-&gt;PrimaryDB</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M1739.14,-305.16C1739.14,-268.02 1739.14,-202 1739.14,-202 1739.14,-202 1397.78,-202 1397.78,-202"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="1397.78,-198.5 1387.78,-202 1397.78,-205.5 1397.78,-198.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1697.13" y="-257.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.00"> Fetch User Context</text>
+</g>
+<!-- GeminiLLM -->
+<g id="node18" class="node">
+<title>GeminiLLM</title>
+<path fill="#f3e8ff" stroke="#d8b4fe" stroke-width="1.5" d="M1830.31,-199C1830.31,-199 1695.69,-199 1695.69,-199 1689.69,-199 1683.69,-193 1683.69,-187 1683.69,-187 1683.69,-163 1683.69,-163 1683.69,-157 1689.69,-151 1695.69,-151 1695.69,-151 1830.31,-151 1830.31,-151 1836.31,-151 1842.31,-157 1842.31,-163 1842.31,-163 1842.31,-187 1842.31,-187 1842.31,-193 1836.31,-199 1830.31,-199"/>
+<text xml:space="preserve" text-anchor="middle" x="1763" y="-179.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Google Gemini LLM</text>
+<text xml:space="preserve" text-anchor="middle" x="1763" y="-162.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(GenAI Inference API)</text>
+</g>
+<!-- AI_Tutor&#45;&gt;GeminiLLM -->
+<g id="edge24" class="edge">
+<title>AI_Tutor-&gt;GeminiLLM</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M1790.73,-293C1790.73,-293 1790.73,-211.94 1790.73,-211.94"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="1787.23,-293 1790.73,-303 1794.23,-293 1787.23,-293"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="1794.23,-211.94 1790.73,-201.94 1787.23,-211.94 1794.23,-211.94"/>
+<text xml:space="preserve" text-anchor="middle" x="1832.14" y="-257.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.00"> Context &amp; Prompts</text>
+</g>
+<!-- CollabService&#45;&gt;PrimaryDB -->
+<g id="edge17" class="edge">
+<title>CollabService-&gt;PrimaryDB</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M1307,-305.27C1307,-305.27 1307,-220.9 1307,-220.9"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="1310.5,-220.9 1307,-210.9 1303.5,-220.9 1310.5,-220.9"/>
+</g>
+<!-- SimOrchestrator&#45;&gt;WS_Server -->
+<g id="edge20" class="edge">
+<title>SimOrchestrator-&gt;WS_Server</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M725.05,-330C718.25,-330 713.96,-330 713.96,-330 713.96,-330 713.96,-175 713.96,-175 713.96,-175 689.57,-175 689.57,-175"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="689.57,-171.5 679.57,-175 689.57,-178.5 689.57,-171.5"/>
+</g>
+<!-- Containers -->
+<g id="node14" class="node">
+<title>Containers</title>
+<path fill="#fecaca" stroke="#f87171" stroke-width="1.5" d="M889.09,-199C889.09,-199 738.91,-199 738.91,-199 732.91,-199 726.91,-193 726.91,-187 726.91,-187 726.91,-163 726.91,-163 726.91,-157 732.91,-151 738.91,-151 738.91,-151 889.09,-151 889.09,-151 895.09,-151 901.09,-157 901.09,-163 901.09,-163 901.09,-187 901.09,-187 901.09,-193 895.09,-199 889.09,-199"/>
+<text xml:space="preserve" text-anchor="middle" x="814" y="-179.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">Isolated Sim Containers</text>
+<text xml:space="preserve" text-anchor="middle" x="814" y="-162.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(Icarus Verilog Instances)</text>
+</g>
+<!-- SimOrchestrator&#45;&gt;Containers -->
+<g id="edge21" class="edge">
+<title>SimOrchestrator-&gt;Containers</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M814,-305.27C814,-305.27 814,-211.94 814,-211.94"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="817.5,-211.94 814,-201.94 810.5,-211.94 817.5,-211.94"/>
+<text xml:space="preserve" text-anchor="middle" x="839.56" y="-263.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.00"> Provision &amp;</text>
+<text xml:space="preserve" text-anchor="middle" x="839.56" y="-251.8" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.00">Scale</text>
+</g>
+<!-- VPIBridge -->
+<g id="node15" class="node">
+<title>VPIBridge</title>
+<path fill="#fecaca" stroke="#f87171" stroke-width="1.5" d="M748.69,-64C748.69,-64 611.31,-64 611.31,-64 605.31,-64 599.31,-58 599.31,-52 599.31,-52 599.31,-28 599.31,-28 599.31,-22 605.31,-16 611.31,-16 611.31,-16 748.69,-16 748.69,-16 754.69,-16 760.69,-22 760.69,-28 760.69,-28 760.69,-52 760.69,-52 760.69,-58 754.69,-64 748.69,-64"/>
+<text xml:space="preserve" text-anchor="middle" x="680" y="-44.2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">VPI Hardware Bridge</text>
+<text xml:space="preserve" text-anchor="middle" x="680" y="-27.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14.00">(State Synchronization)</text>
+</g>
+<!-- WS_Server&#45;&gt;VPIBridge -->
+<g id="edge22" class="edge">
+<title>WS_Server-&gt;VPIBridge</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M637.99,-138.28C637.99,-138.28 637.99,-76.99 637.99,-76.99"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="634.49,-138.28 637.99,-148.28 641.49,-138.28 634.49,-138.28"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="641.49,-76.99 637.99,-66.99 634.49,-76.99 641.49,-76.99"/>
+<text xml:space="preserve" text-anchor="middle" x="652.69" y="-100" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.00"> Forward UI Signals</text>
+</g>
+<!-- Containers&#45;&gt;VPIBridge -->
+<g id="edge23" class="edge">
+<title>Containers-&gt;VPIBridge</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.5" d="M743.8,-138.28C743.8,-138.28 743.8,-76.99 743.8,-76.99"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="740.3,-138.28 743.8,-148.28 747.3,-138.28 740.3,-138.28"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5" points="747.3,-76.99 743.8,-66.99 740.3,-76.99 747.3,-76.99"/>
+<text xml:space="preserve" text-anchor="middle" x="833.22" y="-100" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10.00"> Execute Hardware Logic</text>
+</g>
+</g>
+</svg>

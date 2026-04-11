@@ -1,0 +1,14 @@
+node_modules/
+.next/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+*.vpi
+.claude/
+tsconfig.tsbuildinfo
+*.mp4
+*.srt

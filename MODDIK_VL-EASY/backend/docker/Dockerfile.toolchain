@@ -1,0 +1,19 @@
+# ── Moddik VFEP Toolchain Container ──────────────────────────────────
+# Provides Icarus Verilog (iverilog + vvp) and Verilator for
+# simulation and linting inside a lightweight container.
+
+FROM ubuntu:22.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends \
+      iverilog \
+      verilator \
+    && rm -rf /var/lib/apt/lists/*
+
+# Work directory where source files are mounted
+WORKDIR /work
+
+# Default: keep container alive for docker exec usage
+CMD ["tail", "-f", "/dev/null"]
